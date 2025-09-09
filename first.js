@@ -14,14 +14,14 @@ const data = async function(search){
 
     if(jsonData.cod == 400){
         alert("Please Enter Location")
-        image.src="error1.png";
+        image.src="./assets/error1.png";
         city.innerHTML="";
         temp.innerHTML="";
         type.innerHTML="";
    }
    if(jsonData.cod == 404){
        alert("Please Enter right Location")
-       image.src="error2.png";
+       image.src="./assets/error2.png";
        city.innerHTML=search;
        temp.innerHTML="";
        type.innerHTML="";
@@ -31,17 +31,17 @@ const data = async function(search){
    type.innerHTML=jsonData.weather[0].main;
 
    if(type.innerHTML == "Clouds"){
-       image.src="Clouds.png"
+       image.src="./assets/Clouds.png"
    }else if(type.innerHTML == "Clear"){
-       image.src="clears.png"
+       image.src="./assets/clears.png"
    }else if(type.innerHTML == "Rain"){
-       image.src="rain.png"
+       image.src="./assets/rain.png"
    }else if(type.innerHTML == "Snow"){
-       image.src="rain.png"
+       image.src="./assets/rain.png"
 }else if(type.innerHTML == "Haze") {
-       image.src="haze.png"
+       image.src="./assets/haze.png"
    }else if(type.innerHTML == "Strom") {
-       image.src="strom.png"
+       image.src="./assets/strom.png"
    }
    input.value="";
 }
